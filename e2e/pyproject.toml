@@ -6,13 +6,13 @@ requires-python = ">=3.15,<3.16"
 dependencies = [
     "cbor2==6.3.0",
     "cryptography==50.0.2",
-    "pydantic==2.14.3",
+    "pydantic==2.14.4",
 ]
 
 [dependency-groups]
 dev = [
     "ruff>=0.17.3",
-    "ty==0.0.105",
+    "ty==0.0.109",
 ]
 
 [tool.uv]
